@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anushruth Sai Sharma - Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      background: linear-gradient(135deg, #f3f9ff, #dbeeff);
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
+
+    header {
+      background: linear-gradient(135deg, #4e54c8, #8f94fb);
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+      position: relative;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+
+    nav a {
+      margin: 0 10px;
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+      padding: 6px 12px;
+      border-radius: 6px;
+      transition: background 0.3s ease;
+    }
+
+    nav a:hover {
+      background: rgba(255,255,255,0.2);
+    }
+
+    section {
+      background: white;
+      margin: 30px auto;
+      padding: 30px;
+      max-width: 900px;
+      border-radius: 15px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    section:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 12px 35px rgba(0,0,0,0.15);
+    }
+
+    h2 {
+      color: #4e54c8;
+      margin-bottom: 15px;
+    }
+
+    .project-card {
+      background: #f1f6ff;
+      border-radius: 10px;
+      padding: 20px;
+      margin: 20px 0;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      transition: 0.3s;
+    }
+
+    .project-card:hover {
+      background: #e0ebff;
+      transform: scale(1.02);
+    }
+
+    .about-container {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 30px;
+    }
+
+    .about-container img {
+      width: 180px;
+      height: 180px;
+      border-radius: 12px;
+      object-fit: cover;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+
+    .about-text {
+      flex: 1;
+      min-width: 250px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #4e54c8;
+      color: white;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+      <h1>Anushruth Sai Sharma</h1>
+  <p>
+    Frontend Developer | Python Programmer | B.Tech Student | MACHINE LEARNING
+    &nbsp; | &nbsp;
+    <a href="Resume .pdf" target="_blank" style="color: #ffeb3b; font-weight: bold; text-decoration: none;">
+      📄 Resume
+    </a>
+  </p>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#certificates">Certificates</a>
+      <a href="#achievements">Achievements</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <div class="about-container">
+      <img src="yourphoto.jpg" alt="Anushruth Photo">
+      <div class="about-text">
+        <p>I am Anushruth, an adaptable and enthusiastic programmer skilled in Python, HTML, CSS, and C basics. Known for effective problem-solving and leadership, I regularly participate in technical seminars and college-level coding events.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <ul>
+      <li><strong>Languages:</strong> Python, C (Basics), JavaScript</li>
+      <li><strong>Web:</strong> HTML, CSS, Node.js, Django, Flask</li>
+      <li><strong>Database:</strong> MySQL, SQL</li>
+      <li><strong>Libraries/Tools:</strong> NumPy, Matplotlib, Tkinter, Git, Figma</li>
+      <li><strong>Soft Skills:</strong> Team Leadership, Communication, Time Management</li>
+    </ul>
+  </section>
+
+<section id="projects">
+  <h2>Projects</h2>
+
+  <div class="project-card"
+       onclick="window.open('https://github.com/AnushruthsaiSharma/Weather-App-using-Tkinter-and-OpenWeatherMap-API','_blank')"
+       style="cursor:pointer;">
+    <h3>Weather App</h3>
+    <p>Built a GUI-based weather application using Python and Tkinter. Integrated OpenWeather and TimezoneFinder APIs for real-time weather updates.</p>
+  </div>
+
+  <div class="project-card"
+       onclick="window.open('https://github.com/AnushruthsaiSharma/Transulator','_blank')"
+       style="cursor:pointer;">
+    <h3>Translator App</h3>
+    <p>Multi-language translator with text, speech, and PDF translation using Google Translate API.</p>
+  </div>
+
+  <div class="project-card"
+       onclick="window.open('https://github.com/AnushruthsaiSharma/fake-news-detection','_blank')"
+       style="cursor:pointer;">
+    <h3>Fake News Detection</h3>
+    <p>Flask web app that classifies news articles using ML and Newspaper3k, with summarization features.</p>
+  </div>
+
+  <div class="project-card"
+       onclick="window.open('https://github.com/AnushruthsaiSharma/insect-catch-game','_blank')"
+       style="cursor:pointer;">
+    <h3>Catch The Insect Game</h3>
+    <p>Fun interactive browser game built using HTML, CSS & JavaScript. Catch your selected insect before time runs out!</p>
+  </div>
+</section>
+  <section id="certificates">
+    <h2>Certificates</h2>
+    <ul>
+      <li>Python - Skilltimate</li>
+      <li>SQL Basics - Newton School</li>
+      <li>SQL Database - Microsoft</li>
+      <li>Power BI - Newton School</li>
+      <li>Data Analytics - Deloitte</li>
+      <li>Gen AI & Cloud Study Jams - Google</li>
+    </ul>
+  </section>
+
+  <section id="achievements">
+    <h2>Achievements</h2>
+    <ul>
+      <li>Smart India Hackathon – Developed language translator app</li>
+      <li>Google Developer Student Club – Member (2022–2023)</li>
+      <li>Google Study Jam – Participant (2023)</li>
+      <li>Street Cause – Coordinator (Raised ₹2 lakh for social initiatives)</li>
+    </ul>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email: anushruthanushruthsai@gmail.com</p>
+    <p>Phone: +91 9391477972</p>
+    <p>LinkedIn: <a href="https://www.linkedin.com/in/anushruthsaisharma" target="_blank">anushruthsaisharma</a></p>
+    <p>GitHub: <a href="https://github.com/AnushruthSaiSharma" target="_blank">AnushruthSaiSharma</a></p>
+  </section>
+
+  <footer>
+    <p>© 2025 Anushruth Sai Sharma | Designed & Built by Me</p>
+  </footer>
+</body>
+</html>
